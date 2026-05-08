@@ -1,0 +1,10 @@
+^C:\USERS\TRETEC\DOWNLOADS\BRAKE-ASSIST-SIMULATOR\BRAKE-ASSIST-SIMULATOR\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/TRETEC/Downloads/brake-assist-simulator/brake-assist-simulator -BC:/Users/TRETEC/Downloads/brake-assist-simulator/brake-assist-simulator/build --check-stamp-file C:/Users/TRETEC/Downloads/brake-assist-simulator/brake-assist-simulator/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,6 @@
+scenario_name,road_condition,initial_speed_kmh,obstacle_distance_m,final_state,stopped_before_obstacle,min_distance_m,duration_s
+Urban dry road,DRY,50.00,40.00,BRAKING,yes,0.02,3.90
+Highway dry road,DRY,90.00,80.00,BRAKING,yes,0.04,4.90
+Highway wet road,WET,90.00,80.00,BRAKING,yes,0.02,5.80
+Urban icy road,ICY,50.00,40.00,COLLISION,no,-0.27,4.20
+Emergency case,DRY,90.00,30.00,COLLISION,no,-0.26,1.70

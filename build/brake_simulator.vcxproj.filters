@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\TRETEC\Downloads\brake-assist-simulator\brake-assist-simulator\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\TRETEC\Downloads\brake-assist-simulator\brake-assist-simulator\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{1C6A642E-5DE9-3FAF-96D9-60216C6EACA3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
